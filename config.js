@@ -97,7 +97,7 @@ window.SITE = {
           ] },
         { id: "concert",   name: "Concert",   folder: "images/event/concert",   count: 10, ext: "jpeg" },
         { id: "corporate", name: "Corporate", folder: "images/event/corporate", count: 6 },
-        { id: "wedding", name: "Wedding", folder: "images/event/wedding", count: 7 },
+        { id: "wedding", name: "Wedding", folder: "images/event/wedding", count: 7, ext: "jpeg"  },
         { id: "other",     name: "Other",     folder: "images/event/other",     count: 6 },
       ],
     },
