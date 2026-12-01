@@ -95,7 +95,7 @@ window.SITE = {
         { id: "wedding",   name: "Wedding",   items: [
             { youtube: "https://youtu.be/wjRFVfU2EiE", caption: "Wedding Film" },
           ] },
-        { id: "concert",   name: "Concert",   folder: "images/event/concert",   count: 6, ext: "jpeg" },
+        { id: "concert",   name: "Concert",   folder: "images/event/concert",   count: 10, ext: "jpeg" },
         { id: "corporate", name: "Corporate", folder: "images/event/corporate", count: 6 },
         { id: "other",     name: "Other",     folder: "images/event/other",     count: 6 },
       ],
