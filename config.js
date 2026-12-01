@@ -97,6 +97,7 @@ window.SITE = {
           ] },
         { id: "concert",   name: "Concert",   folder: "images/event/concert",   count: 10, ext: "jpeg" },
         { id: "corporate", name: "Corporate", folder: "images/event/corporate", count: 6 },
+        { id: "wedding", name: "Wedding", folder: "images/event/wedding", count: 7 },
         { id: "other",     name: "Other",     folder: "images/event/other",     count: 6 },
       ],
     },
@@ -126,6 +127,7 @@ window.SITE = {
       id: "wedding-film", type: "video",
       title: "Wedding Film", caption: "Love stories on film",
       image: "images/wedding.jpg",
+      folder: "images/wedding", count: 7,
       items: [
         { youtube: "https://youtu.be/wjRFVfU2EiE", caption: "Wedding Film" },
       ],
